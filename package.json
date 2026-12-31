@@ -1,0 +1,15 @@
+{
+  "name": "vocab-content",
+  "private": true,
+  "type": "module",
+  "description": "Generates, validates and tops up the Vocab word-of-the-day list (words.json).",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "check": "node check.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "zod": "^4.6.7"
+  }
+}

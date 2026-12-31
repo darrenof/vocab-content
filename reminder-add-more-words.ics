@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vocab//Content reminder//EN
+BEGIN:VEVENT
+UID:vocab-add-words-2027-10-24@vocab.local
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Vocab: add more words (about 2 months left)
+DESCRIPTION:content/words.json runs out on 2027-12-27. Add at least a year of new words now. Run "cd content && npm run check" to see the current runway. Write or generate a new batch and import it with "node import-batch.mjs <batch.json>" (see content/README.md).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vocab: add more words before the list runs out on 2027-12-27
+TRIGGER:-P0D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vocab: words run out in 2 weeks if not added yet
+TRIGGER:P14D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
